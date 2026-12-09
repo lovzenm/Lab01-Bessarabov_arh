@@ -15,7 +15,8 @@
 // Console.WriteLine($"Память процесса: {memory} МБ");
 // Console.ReadLine();
 
-using System.Diagnostics;
+using System.Diagnostics; 
+// задание 2:
 
 Console.WriteLine("МИНИ-МОНИТОР СИСТЕМЫ\n");
 
